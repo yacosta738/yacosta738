@@ -94,12 +94,12 @@ Antigravity-Cli          0 lines             ░░░░░░░░░░░�
 ## :memo: Blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Understanding CORS in Web Development](https://blog.yunielacosta.com/2023/04/03/understanding-cors-in-web-development/)
-- [OAuth vs OIDC vs SAML: Authentication vs Authorization](https://blog.yunielacosta.com/2023/03/29/understanding-oauth-oidc-and-saml-authentication-vs-authorization/)
-- [SOLID Principles Explained for Maintainable Software](https://blog.yunielacosta.com/2023/03/23/solid-principles-explained-building-more-maintainable-and-understandable-software/)
-- [[D] The Dependency Inversion Principle](https://blog.yunielacosta.com/2023/03/18/d-the-dependency-inversion-principle/)
-- [[I] The Interface Segregation Principle](https://blog.yunielacosta.com/2023/03/17/i-the-interface-segregation-principle/)
-- [[L] The Liskov Substitution Principle](https://blog.yunielacosta.com/2023/03/08/l-the-liskov-substitution-principle/)
+- [Un postmortem que termina en «error humano» dejó preguntas sin responder](https://blog.yunielacosta.com/2026/12/21/un-postmortem-que-termina-en-error-humano-dejo-preguntas-sin-responder/)
+- [Tu API puede repetir registros aunque el ORDER BY sea correcto](https://blog.yunielacosta.com/2026/12/19/tu-api-puede-repetir-registros-aunque-el-order-by-sea-correcto/)
+- [Dos transacciones pueden hacer commit y romper la misma regla](https://blog.yunielacosta.com/2026/12/17/dos-transacciones-pueden-hacer-commit-y-romper-la-misma-regla/)
+- [Un timeout no significa que tu operación haya fallado](https://blog.yunielacosta.com/2026/12/15/un-timeout-no-significa-que-tu-operacion-haya-fallado/)
+- [Kafka lag en cero no significa trabajo terminado](https://blog.yunielacosta.com/2026/12/13/kafka-lag-en-cero-no-significa-trabajo-terminado/)
+- [Un Bloom Filter no debería decidir qué URLs pierde tu crawler](https://blog.yunielacosta.com/2026/12/13/un-bloom-filter-no-deberia-decidir-que-urls-pierde-tu-crawler/)
 <!-- BLOG-POST-LIST:END -->
 
 | GitHub Stats  | GitHub Streak           |
