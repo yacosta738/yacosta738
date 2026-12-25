@@ -13,15 +13,15 @@ With over 9 years of experience in software development, I specialize in front-e
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/yacosta738) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/yacosta738) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yacosta738) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yacosta738) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/yacosta738) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/yacosta738) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/9894376) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@yacosta738) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/yacosta738) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/yacosta738) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/yacosta738) 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%2C535%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%2C546%20hrs%205%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                35194 commits       ███████░░░░░░░░░░░░░░░░░░   26.15 % 
-🌆 Daytime                49279 commits       █████████░░░░░░░░░░░░░░░░   36.62 % 
-🌃 Evening                43093 commits       ████████░░░░░░░░░░░░░░░░░   32.02 % 
-🌙 Night                  6999 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+🌞 Morning                35391 commits       ███████░░░░░░░░░░░░░░░░░░   26.23 % 
+🌆 Daytime                49379 commits       █████████░░░░░░░░░░░░░░░░   36.59 % 
+🌃 Evening                43195 commits       ████████░░░░░░░░░░░░░░░░░   32.01 % 
+🌙 Night                  6979 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
 ```
 
 
@@ -29,37 +29,37 @@ With over 9 years of experience in software development, I specialize in front-e
 
 ```text
 💬 Programming Languages: 
-Other                    23 hrs 10 mins      ██████████████████░░░░░░░   72.21 % 
-Markdown                 3 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-Rust                     1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
-Makefile                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-JavaScript               35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+Other                    18 hrs 46 mins      ████████████░░░░░░░░░░░░░   47.12 % 
+Rust                     5 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
+Markdown                 5 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
+Vue                      2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+JavaScript               2 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 43 mins (92.63%)
+⏱ AI Coding Time: 37 hrs 47 mins (94.82%)
 
-✍️ 1,893 lines written by AI, 6,277 lines written by hand (23.17% AI-written)
+✍️ 21,337 lines written by AI, 6,378 lines written by hand (76.99% AI-written)
 
-🔤 56,253,131 Input Tokens, 5,231,434 Output Tokens
+🔤 49,608,888 Input Tokens, 5,753,642 Output Tokens
 
-💵 $89.75 Estimated AI Cost This Week
+💵 $169.98 Estimated AI Cost This Week
 
-🧠 64 AI Sessions, 225 AI Prompts
+🧠 62 AI Sessions, 195 AI Prompts
 
-Opus                     2,093 lines         ████████████████████████░   96.76 % 
-GPT                      70 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+Opus                     22,098 lines        █████████████████████████   99.84 % 
+GPT                      36 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 Intellijidea             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Datagrip                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 23.17% of written lines came from AI
-📄 Detailed Prompter — average 699 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 98.61% of changed lines were hand-edited
+🤖 AI-Driven — 76.99% of written lines came from AI
+📚 Verbose Prompter — average 2,389 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 87.49% of changed lines were hand-edited
 ```
 
 
