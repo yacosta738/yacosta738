@@ -18,10 +18,10 @@ With over 9 years of experience in software development, I specialize in front-e
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                35218 commits       ███████░░░░░░░░░░░░░░░░░░   26.16 % 
-🌆 Daytime                49263 commits       █████████░░░░░░░░░░░░░░░░   36.59 % 
-🌃 Evening                43027 commits       ████████░░░░░░░░░░░░░░░░░   31.96 % 
-🌙 Night                  7127 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+🌞 Morning                29273 commits       ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+🌆 Daytime                43851 commits       █████████░░░░░░░░░░░░░░░░   36.80 % 
+🌃 Evening                38307 commits       ████████░░░░░░░░░░░░░░░░░   32.14 % 
+🌙 Night                  7740 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
 ```
 
 
@@ -29,19 +29,19 @@ With over 9 years of experience in software development, I specialize in front-e
 
 ```text
 💬 Programming Languages: 
-Other                    12 hrs 44 mins      █████████░░░░░░░░░░░░░░░░   36.76 % 
-Markdown                 6 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
-Rust                     5 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Vue                      2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-JavaScript               2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+Other                    12 hrs 44 mins      █████████░░░░░░░░░░░░░░░░   37.38 % 
+Rust                     5 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+Markdown                 5 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Vue                      2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
+JavaScript               2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 1 min (95.22%)
+⏱ AI Coding Time: 33 hrs 1 min (96.83%)
 
-✍️ 22,675 lines written by AI, 5,982 lines written by hand (79.13% AI-written)
+✍️ 22,675 lines written by AI, 4,589 lines written by hand (83.17% AI-written)
 
 🔤 36,343,799 Input Tokens, 4,565,444 Output Tokens
 
@@ -56,10 +56,10 @@ Datagrip                 0 lines             ░░░░░░░░░░░�
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 79.13% of written lines came from AI
+🤖 AI-Driven — 83.17% of written lines came from AI
 📚 Verbose Prompter — average 3,095 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 86.76% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 86.66% of changed lines were hand-edited
 ```
 
 
