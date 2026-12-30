@@ -18,10 +18,10 @@ With over 9 years of experience in software development, I specialize in front-e
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                33785 commits       ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
-🌆 Daytime                48951 commits       █████████░░░░░░░░░░░░░░░░   36.66 % 
-🌃 Evening                42869 commits       ████████░░░░░░░░░░░░░░░░░   32.11 % 
-🌙 Night                  7910 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+🌞 Morning                29696 commits       ██████░░░░░░░░░░░░░░░░░░░   24.69 % 
+🌆 Daytime                44188 commits       █████████░░░░░░░░░░░░░░░░   36.74 % 
+🌃 Evening                38650 commits       ████████░░░░░░░░░░░░░░░░░   32.14 % 
+🌙 Night                  7723 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
 ```
 
 
@@ -29,37 +29,37 @@ With over 9 years of experience in software development, I specialize in front-e
 
 ```text
 💬 Programming Languages: 
-Other                    10 hrs 22 mins      ████████░░░░░░░░░░░░░░░░░   31.74 % 
-Rust                     6 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
-Markdown                 4 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
-Vue                      3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
-JavaScript               2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
+Other                    6 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
+Rust                     6 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+Vue                      5 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
+Markdown                 4 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+JavaScript               3 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 8 mins (95.23%)
+⏱ AI Coding Time: 31 hrs 52 mins (94.76%)
 
-✍️ 24,049 lines written by AI, 4,634 lines written by hand (83.84% AI-written)
+✍️ 26,999 lines written by AI, 4,635 lines written by hand (85.35% AI-written)
 
-🔤 28,977,515 Input Tokens, 4,158,587 Output Tokens
+🔤 20,422,804 Input Tokens, 3,519,583 Output Tokens
 
-💵 $191.78 Estimated AI Cost This Week
+💵 $249.36 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 142 AI Prompts
+🧠 49 AI Sessions, 148 AI Prompts
 
-Opus                     24,856 lines        █████████████████████████   99.86 % 
-GPT                      36 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Opus                     28,517 lines        █████████████████████████   99.76 % 
+GPT                      69 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 Intellijidea             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 83.84% of written lines came from AI
-📚 Verbose Prompter — average 3,908 characters per prompt
+🤖 AI-Driven — 85.35% of written lines came from AI
+📚 Verbose Prompter — average 4,244 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 85.98% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 84.23% of changed lines were hand-edited
 ```
 
 
