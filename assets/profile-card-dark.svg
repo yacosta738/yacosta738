@@ -83,8 +83,8 @@
     <text x="360" y="395">Blog:<tspan x="870" text-anchor="end" fill="#8b949e">blog.yunielacosta.com</tspan></text>
 
     <text x="360" y="421" fill="#64FFDA" font-weight="bold">GitHub Stats</text>
-    <text x="360" y="439">Repos: <tspan id="repo_data" fill="#8b949e">233</tspan> {Contributed: <tspan id="contrib_data" fill="#8b949e">237</tspan>} | Stars: <tspan id="star_data" fill="#8b949e">108</tspan></text>
-    <text x="360" y="457">Commits: <tspan id="commit_data" fill="#8b949e">3,711</tspan> | Followers: <tspan id="follower_data" fill="#8b949e">38</tspan></text>
-    <text x="360" y="475">Lines of Code: <tspan id="loc_total" fill="#8b949e">4,113,942</tspan> ( <tspan id="loc_add" fill="#3fb950">8,357,950</tspan>++, <tspan id="loc_del" fill="#f85149">4,244,008</tspan>-- )</text>
+    <text x="360" y="439">Repos: <tspan id="repo_data" fill="#8b949e">232</tspan> {Contributed: <tspan id="contrib_data" fill="#8b949e">236</tspan>} | Stars: <tspan id="star_data" fill="#8b949e">108</tspan></text>
+    <text x="360" y="457">Commits: <tspan id="commit_data" fill="#8b949e">3,714</tspan> | Followers: <tspan id="follower_data" fill="#8b949e">38</tspan></text>
+    <text x="360" y="475">Lines of Code: <tspan id="loc_total" fill="#8b949e">4,114,077</tspan> ( <tspan id="loc_add" fill="#3fb950">8,358,096</tspan>++, <tspan id="loc_del" fill="#f85149">4,244,019</tspan>-- )</text>
   </g>
 </svg>
